@@ -96,7 +96,16 @@ IF extract(dow from NEW."dateStart") <> 1 AND extract(dow from NEW."dateEnd") <>
 ```
 
 # Feature Implemented and Changelog
-### 2022-07-31
+## 2022-07-31
+Just consider this as a late submission since I just have time today to fiddle a little with this project
+### Feature
+* Add copy individual shift feature. This will help user to copy single shift (e.g: copy Morning shift and just change date to next day to enter next day shift)
+* Add copy weekly shift feature. This will help user to copy entire week shift into next week. Please note that this feature will ignore invalid time shift (overlapped time, published week, etc)
+* Add clear weekly shift feature. This will help user to clear weekly shift easily instead of deleting them one by one
+
+### Fix
+* Fix date on weekpicker component should be same as previous value when user navigating back from ShitForm page (either clicking back or add/update) 
+
 ## 2022-07-29
 This is initial submission, all feature listed below supposed to be working
 ### Feature
@@ -105,7 +114,7 @@ This is initial submission, all feature listed below supposed to be working
 * Delete shift. User can delete shift but can't delete shift that already on published week
 * Publish week. User can publish a one week worth of shift which will be displayed on screen as week published with green label
 
-### Bug
+### Bug Found
 * Weekpicker on Shift page would reset to current week after clicking back or save/update on ShiftForm page
 
 # What Would I Miss
