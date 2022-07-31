@@ -36,7 +36,7 @@ To be honest, I am pretty much unfamiliar with the stack (package,framework, etc
 * HapiJS. This is tough one. I mainly use Laravel(PHP) as my preferred stack, especially after they release octane which technically allow laravel to be non-blocking just like Node server. Other than that I occassionally use Node + Express + Typescript as my backend stack. This is actually the first time I heard about HapiJS so I spent longer time to read documentation and example first. I still can't grasp HapiJS fully but I got the idea on how to add new controller, create new route, etc.. at least to make it running.
 * TypeORM. This one also tough since I prefer Knex (since they have similar approach and structure like Laravel Query Builder). But after reading more documentation and example, I got the grasp of it and can perform some simple query (can't say about complex one with subquery, join,CTE,etc). A nice alternative for Knex though. 
 * React. This is the toughest one! I commonly use Angular as my framework so it is a little bit hard to understand the flow and the lifecycle first. Luckily, React has big community so there are lots of examples to learn from. And boilerplate provided is also very concise and easy to read.
-~~Redux~~ Don't have enough time to learn and implement this, though I would think that this is more like creating service in Angular (which can be used to share data across component?? please CMIIW)
+* ~~Redux~~ Don't have enough time to learn and implement this, though I would think that this is more like creating service in Angular (which can be used to share data across component?? please CMIIW)
 
 ### Boilerplate Version
 Some of the package on boilerplate is not up-to-date and some of them already have breaking changes version (which would include documentation and example also). I am tempted to update the package, however, I decided not to update it for now. I am afraid that by updating them to latest version then there would be more regression to test and fix first. 
@@ -95,6 +95,18 @@ IF extract(dow from NEW."dateStart") <> 1 AND extract(dow from NEW."dateEnd") <>
   END IF;
 ```
 
+# Feature Implemented and Changelog
+### 2022-07-31
+## 2022-07-29
+This is initial submission, all feature listed below supposed to be working
+### Feature
+* Add new shift to database. User can't add shift that would overlap with other shift on sameday and can't add shift on published week already
+* Edit shift. User can't edit shift that would overlap with other shift on same day and can't edit shift that already on published week
+* Delete shift. User can delete shift but can't delete shift that already on published week
+* Publish week. User can publish a one week worth of shift which will be displayed on screen as week published with green label
+
+### Bug
+* Weekpicker on Shift page would reset to current week after clicking back or save/update on ShiftForm page
 
 # What Would I Miss
 Since I don't have luxury of time to work on this, I would say that the biggest miss on this project is that I can't implement Redux in frontend. Since I am not really advanced React programmer (for now :smiley: ), I still think that my frontend coding would need more optimization. 
