@@ -115,9 +115,13 @@ This is initial submission, all feature listed below supposed to be working
 * Publish week. User can publish a one week worth of shift which will be displayed on screen as week published with green label
 
 ### Bug Found
-* Weekpicker on Shift page would reset to current week after clicking back or save/update on ShiftForm page
+* ~~Weekpicker on Shift page would reset to current week after clicking back or save/update on ShiftForm page~~ 
 
-# What Would I Miss
-Since I don't have luxury of time to work on this, I would say that the biggest miss on this project is that I can't implement Redux in frontend. Since I am not really advanced React programmer (for now :smiley: ), I still think that my frontend coding would need more optimization. 
+# What Should (Would?) I Implement Next
+* Implementing Redux as state container instead
+* Creating login module and implement JWT as auth mechanism and security layer for calling API
+* Do Unit Testing
+* Update dependency for both backend and frontend to latest version available
+* Build both backend and frontend and deploy to cloud container (Heroku?)
 
-As for both backend and frontend stack, I actually would like to be able to update dependency to latest version first
+Since I don't have luxury of time to work on this project, above list might be done one by one (not in particular order) in future commit update
