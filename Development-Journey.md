@@ -117,6 +117,15 @@ This is initial submission, all feature listed below supposed to be working
 ### Bug Found
 * ~~Weekpicker on Shift page would reset to current week after clicking back or save/update on ShiftForm page~~ 
 
+## Proof Of Work
+![Button disabled on published weeks](https://user-images.githubusercontent.com/17917649/184051130-9dc7d54a-5693-4500-abdc-d1546fcdca47.png)
+`On a published weeks, some button will be disabled like publish button, add button, edit button, and delete button`
+![Button enabled on non-published weeks](https://user-images.githubusercontent.com/17917649/184051407-630cb8f3-c2cd-4c7a-a811-5e2b52fb5e6b.png)
+`On a non published weeks, all button will still be enabled`
+![Can not edit/add on conflicting schedule with error message](https://user-images.githubusercontent.com/17917649/184051017-17cd9033-f110-4bf6-b4d3-ea451aa8c88a.png)
+`Upon editing or adding new shifts, backend will throw error message if schedule have conflict`
+
+
 # What Should (Would?) I Implement Next
 * Implementing Redux as state container instead
 * Creating login module and implement JWT as auth mechanism and security layer for calling API
